@@ -1,0 +1,66 @@
+/* App.css */
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #111827;
+  color: #fff;
+}
+
+.searchContainer {
+  margin-top: 40px;
+  padding: 0 250px;
+}
+
+.inputBox {
+  display: flex;
+  align-items: center;
+  border: 1px solid #374151;
+  border-radius: 4px;
+  height: 50px;
+  background-color: #1F2937;
+  transition: border-color 0.3s;
+}
+
+.inputBox input {
+  flex: 1;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 16px;
+  padding: 0 10px;
+}
+
+.searchIcon {
+  margin-left: 12px;
+  cursor: pointer;
+}
+
+.resultContainer {
+  padding: 20px 0;
+  margin-top: 40px;
+  min-height: 40vh;
+  margin-left: 250px;
+  margin-right: 250px;
+  border-top: 1px solid #374151;
+  border-bottom: 1px solid #374151;
+  color: #fff;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  background-color: #1F2937;
+  color: #fff;
+  text-align: center;
+}
+
+.loader {
+  margin-top: 20px;
+}
+
+
